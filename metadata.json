@@ -1,0 +1,6 @@
+{
+  "name": "Maison Restaurant",
+  "description": "Luxury editorial restaurant showcase featuring modern European and Indian hospitality, interactive digital menu, table reservation enquiries, and online ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
